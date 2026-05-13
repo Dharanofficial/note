@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: auto;
+}
+
+body{
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+}
+.head1{
+background-color: purple;
+padding: 2%;
+font-size: 100%;
+}
+.bookcontainer{
+    width: 25%;
+    padding: 3.2%;
+    background-color: aquamarine;
+    border-radius: 10%;
+    border-style:solid;
+    border-color: black;
+    margin-top: 2%;
+    margin-left: 4%;
+    display: inline-block;
+}
+.bookcontainer button{
+    background-color: brown;
+    border-radius: 30%;
+    padding: 2%;
+    margin-top: 5%;
+}
+.bit1{
+    background-color: purple;
+    color: rgba(8, 5, 0, 0.76);
+    border-radius: 100%;
+    padding: 10px;
+    border: none;
+    font-size: 50px;
+    position: fixed;
+    bottom: 2%;
+    right: 30px;
+    display: flexbox;
+    }
+    .popbox{
+        background-color: black;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        opacity: 0.7;
+        display: none;
+    }
+.classbox{
+    background-color:purple;
+    width: 30%;
+    padding: 3.2%;
+    border-radius: 15%;
+    left: 30%;
+    top:30%;
+    position: absolute;
+    z-index: 2;
+    font-size: 75%;
+    display: none;
+    border-style: solid;
+}
+.classbox input{
+    background-color:rgb(238, 17, 238);
+    text-align: center;
+    width: 100%;
+    padding: auto;
+    margin: 10px;
+    border-bottom:solid white 2x;
+    font-size: 20px;
+    font-style:inherit;
+    border: none;
+}
+.classbox input,placeholder{
+    color: black;
+}
+.classbox button{
+    background-color: black;
+    color: aliceblue;
+    border-radius: 30%;
+    font-size: 120%;
+   padding: 7.5px;
+
+}
+.classbox input:focus{
+    outline: none;
+}
+.classbox textarea:focus{
+    outline: none;
+}
